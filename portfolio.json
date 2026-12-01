@@ -1906,6 +1906,16 @@
       "return_pct": NaN,
       "positions": 10,
       "trades_today": 0
+    },
+    {
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01 07:11",
+      "cash": 1685.96,
+      "equity_value": NaN,
+      "total_value": NaN,
+      "return_pct": NaN,
+      "positions": 10,
+      "trades_today": 0
     }
   ],
   "created": "2026-03-19",
