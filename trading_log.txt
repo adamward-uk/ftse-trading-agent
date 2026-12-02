@@ -3942,3 +3942,66 @@
 [2026-12-01 07:11:16] [INFO] Done | Total: £nan | Return: +nan% | Trades: 0
 [2026-12-01 07:11:16] [INFO] Dashboard saved → dashboard.html
 [2026-12-01 07:11:16] [INFO] Complete.
+[2026-12-02 14:01:57] [INFO] Starting FTSE 250 Paper Trading Agent (Cloud)
+[2026-12-02 14:01:57] [INFO] ============================================================
+[2026-12-02 14:01:57] [INFO] FTSE Trading Agent — 2026-12-02 14:01
+[2026-12-02 14:01:57] [INFO] Cash: £1,685.96 | Positions: 10
+[2026-12-02 14:02:01] [INFO] Portfolio total: £12,500.74
+[2026-12-02 14:02:01] [INFO] --- Sell evaluation ---
+[2026-12-02 14:02:01] [INFO]   HOLD LRE.L pnl=+16.2% score=62.3 258d
+[2026-12-02 14:02:02] [INFO]   HOLD INVP.L pnl=+4.1% score=68.8 258d
+[2026-12-02 14:02:02] [INFO]   HOLD UKW.L pnl=+19.1% score=65.1 202d
+[2026-12-02 14:02:03] [INFO]   HOLD IPO.L pnl=+18.8% score=66.2 194d
+[2026-12-02 14:02:04] [INFO]   HOLD NESF.L pnl=+9.1% score=34.3 182d
+[2026-12-02 14:02:04] [INFO]   HOLD TEP.L pnl=+2.9% score=59.2 147d
+[2026-12-02 14:02:04] [INFO]   SELL 352x EMG.L @ £2.89 | Trailing cut -8.4% after 119d
+[2026-12-02 14:02:05] [INFO]   HOLD TBCG.L pnl=-4.5% score=71.0 22d
+[2026-12-02 14:02:05] [INFO]   HOLD MKS.L pnl=-4.0% score=67.5 12d
+[2026-12-02 14:02:06] [INFO]   HOLD CARD.L pnl=-6.0% score=65.0 12d
+[2026-12-02 14:02:06] [INFO] --- Buy scan (1 slots, £2,704.65 cash) ---
+[2026-12-02 14:02:07] [INFO]   ABDN.L       score= 57.4 RSI=52.5 P/E=11.0   news=50.0 Aberdeen Group Plc
+[2026-12-02 14:02:10] [INFO]   QLT.L        score= 55.1 RSI=46.9 P/E=21.2   news=50.0 Quilter plc
+[2026-12-02 14:02:11] [INFO]   EMG.L        score= 65.8 RSI=35.8 P/E=14.5   news=50.0 Man Group Plc
+[2026-12-02 14:02:12] [INFO]   ITRK.L       score= 45.9 RSI=35.0 P/E=28.8   news=50.0 Intertek Group plc
+[2026-12-02 14:02:13] [INFO]   JDW.L        score= 53.5 RSI=36.6 P/E=18.0   news=50.0 J D Wetherspoon plc
+[2026-12-02 14:02:13] [INFO]   HFD.L        score= 58.6 RSI=57.0 P/E=13.2   news=50.0 Halfords Group plc
+[2026-12-02 14:02:15] [INFO]   SMWH.L       score= 42.6 RSI=26.7 P/E=N/A    news=50.0 WH Smith PLC
+[2026-12-02 14:02:17] [INFO]   WOSG.L       score= 60.3 RSI=36.6 P/E=17.4   news=50.0 Watches of Switzerland Group
+[2026-12-02 14:02:18] [INFO]   TATE.L       score= 44.4 RSI=53.0 P/E=35.2   news=50.0 Tate & Lyle plc
+[2026-12-02 14:02:19] [INFO]   SBRY.L       score= 47.8 RSI=40.6 P/E=17.8   news=50.0 J Sainsbury plc
+[2026-12-02 14:02:21] [INFO]   IMI.L        score= 55.4 RSI=47.7 P/E=22.1   news=50.0 IMI plc
+[2026-12-02 14:02:22] [INFO]   MGAM.L       score= 44.7 RSI=41.1 P/E=N/A    news=50.0 Morgan Advanced Materials pl
+[2026-12-02 14:02:22] [INFO]   VSVS.L       score= 40.5 RSI=62.1 P/E=31.9   news=50.0 Vesuvius plc
+[2026-12-02 14:02:24] [INFO]   VCT.L        score= 42.4 RSI=50.8 P/E=N/A    news=50.0 Victrex plc
+[2026-12-02 14:02:25] [INFO]   MSLH.L       score= 57.9 RSI=28.7 P/E=19.2   news=50.0 Marshalls plc
+[2026-12-02 14:02:26] [INFO]   TPK.L        score= 43.6 RSI=29.9 P/E=N/A    news=50.0 Travis Perkins plc
+[2026-12-02 14:02:26] [INFO]   SHI.L        score= 35.4 RSI=44.2 P/E=N/A    news=50.0 SIG plc
+[2026-12-02 14:02:27] [INFO]   ALFA.L       score= 52.1 RSI=42.0 P/E=18.5   news=50.0 Alfa Financial Software Hold
+[2026-12-02 14:02:28] [INFO]   BYIT.L       score= 64.2 RSI=26.3 P/E=19.6   news=50.0 Bytes Technology Group plc
+[2026-12-02 14:02:30] [INFO]   CTEC.L       score= 37.6 RSI=68.6 P/E=55.4   news=50.0 Convatec Group PLC
+[2026-12-02 14:02:31] [INFO]   AUTO.L       score= 57.7 RSI=38.7 P/E=15.3   news=50.0 Autotrader Group plc
+[2026-12-02 14:02:33] [INFO]   BOY.L        score= 49.4 RSI=52.6 P/E=27.1   news=50.0 Bodycote plc
+[2026-12-02 14:02:35] [INFO]   SAFE.L       score= 53.9 RSI=44.0 P/E=18.3   news=50.0 Safestore Holdings Plc
+[2026-12-02 14:02:36] [INFO]   UTG.L        score= 48.9 RSI=33.8 P/E=N/A    news=50.0 Unite Group PLC
+[2026-12-02 14:02:37] [INFO]   WKP.L        score= 39.7 RSI=19.2 P/E=N/A    news=50.0 Workspace Group Plc
+[2026-12-02 14:02:39] [INFO]   OXB.L        score= 40.7 RSI=47.7 P/E=N/A    news=50.0 Oxford Biomedica plc
+[2026-12-02 14:02:39] [INFO]   ELM.L        score= 58.3 RSI=52.1 P/E=21.7   news=50.0 Elementis plc
+[2026-12-02 14:02:41] [INFO]   MAB.L        score= 54.6 RSI= 7.6 P/E=10.3   news=50.0 Mitchells & Butlers plc
+[2026-12-02 14:02:42] [INFO]   RCH.L        score= 38.5 RSI=56.4 P/E=N/A    news=50.0 Reach plc
+[2026-12-02 14:02:43] [INFO]   CRST.L       score= 39.3 RSI= 9.2 P/E=4.3    news=50.0 Crest Nicholson Holdings plc
+[2026-12-02 14:02:45] [INFO]   PSN.L        score= 64.3 RSI=29.0 P/E=12.9   news=50.0 Persimmon Plc
+[2026-12-02 14:02:46] [INFO]   BKG.L        score= 51.7 RSI=10.5 P/E=8.8    news=50.0 The Berkeley Group Holdings 
+[2026-12-02 14:02:47] [INFO]   INCH.L       score= 55.1 RSI=68.4 P/E=11.0   news=50.0 Inchcape plc
+[2026-12-02 14:02:47] [INFO]   RHIM.L       score= 57.8 RSI=31.8 P/E=12.0   news=50.0 RHI Magnesita N.V.
+[2026-12-02 14:02:49] [INFO]   GAW.L        score= 48.4 RSI=38.5 P/E=26.0   news=50.0 Games Workshop Group PLC
+[2026-12-02 14:02:50] [INFO]   NXT.L        score= 55.1 RSI=48.0 P/E=20.3   news=50.0 NEXT plc
+[2026-12-02 14:02:51] [INFO]   JET2.L       score= 57.6 RSI=16.6 P/E=7.0    news=50.0 Jet2 plc
+[2026-12-02 14:02:52] [INFO]   DPLM.L       score= 55.9 RSI=38.6 P/E=36.3   news=50.0 Diploma PLC
+[2026-12-02 14:02:53] [INFO]   ESNT.L       score= 48.4 RSI=35.3 P/E=54.0   news=50.0 Essentra plc
+[2026-12-02 14:02:55] [INFO]   ITV.L        score= 61.1 RSI=31.7 P/E=10.5   news=50.0 ITV plc
+[2026-12-02 14:02:56] [INFO]   HTWS.L       score= 42.0 RSI=48.3 P/E=117.7  news=50.0 Helios Towers plc
+[2026-12-02 14:02:56] [INFO]   BUY  388x EMG.L (Man Group Plc) @ £2.89 = £1,122.87 | Score 65.8 | P/E 14.5 | RevGrow +48% | RSI 36 oversold
+[2026-12-02 14:02:58] [INFO] ============================================================
+[2026-12-02 14:02:58] [INFO] Done | Total: £12,500.95 | Return: +25.01% | Trades: 2
+[2026-12-02 14:02:58] [INFO] Dashboard saved → dashboard.html
+[2026-12-02 14:02:58] [INFO] Complete.

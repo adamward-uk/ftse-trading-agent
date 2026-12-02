@@ -1,5 +1,5 @@
 {
-  "cash": 1685.9579999999976,
+  "cash": 1581.7739999999978,
   "holdings": {
     "LRE.L": {
       "shares": 157,
@@ -43,13 +43,6 @@
       "score_at_buy": 62.3,
       "name": "Telecom Plus Plc"
     },
-    "EMG.L": {
-      "shares": 352,
-      "avg_cost": 3.16,
-      "first_bought": "2026-08-05",
-      "score_at_buy": 68.4,
-      "name": "Man Group Plc"
-    },
     "TBCG.L": {
       "shares": 21,
       "avg_cost": 55.05,
@@ -70,6 +63,13 @@
       "first_bought": "2026-11-20",
       "score_at_buy": 63.8,
       "name": "Card Factory plc"
+    },
+    "EMG.L": {
+      "shares": 388,
+      "avg_cost": 2.894,
+      "first_bought": "2026-12-02",
+      "score_at_buy": 65.8,
+      "name": "Man Group Plc"
     }
   },
   "trades": [
@@ -513,6 +513,29 @@
       "total": 1119.02,
       "score": 63.8,
       "reason": "Score 63.8 | P/E 8.2 | RevGrow +5% | RSI 27 oversold",
+      "news_headlines": []
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "EMG.L",
+      "name": "Man Group Plc",
+      "action": "SELL",
+      "shares": 352,
+      "price": 2.894,
+      "total": 1018.69,
+      "pnl_pct": -8.42,
+      "reason": "Trailing cut -8.4% after 119d"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "EMG.L",
+      "name": "Man Group Plc",
+      "action": "BUY",
+      "shares": 388,
+      "price": 2.894,
+      "total": 1122.87,
+      "score": 65.8,
+      "reason": "Score 65.8 | P/E 14.5 | RevGrow +48% | RSI 36 oversold",
       "news_headlines": []
     }
   ],
@@ -1916,6 +1939,16 @@
       "return_pct": NaN,
       "positions": 10,
       "trades_today": 0
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02 14:01",
+      "cash": 1581.77,
+      "equity_value": 10919.18,
+      "total_value": 12500.95,
+      "return_pct": 25.01,
+      "positions": 10,
+      "trades_today": 2
     }
   ],
   "created": "2026-03-19",
