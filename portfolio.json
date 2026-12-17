@@ -1,5 +1,5 @@
 {
-  "cash": 1581.7739999999978,
+  "cash": 1498.533999999998,
   "holdings": {
     "LRE.L": {
       "shares": 157,
@@ -50,13 +50,6 @@
       "score_at_buy": 68.0,
       "name": "TBC Bank Group PLC"
     },
-    "MKS.L": {
-      "shares": 246,
-      "avg_cost": 4.543,
-      "first_bought": "2026-11-20",
-      "score_at_buy": 65.1,
-      "name": "Marks and Spencer Group plc"
-    },
     "CARD.L": {
       "shares": 1363,
       "avg_cost": 0.821,
@@ -70,6 +63,13 @@
       "first_bought": "2026-12-02",
       "score_at_buy": 65.8,
       "name": "Man Group Plc"
+    },
+    "MKS.L": {
+      "shares": 266,
+      "avg_cost": 4.162,
+      "first_bought": "2026-12-17",
+      "score_at_buy": 65.9,
+      "name": "Marks and Spencer Group plc"
     }
   },
   "trades": [
@@ -536,6 +536,29 @@
       "total": 1122.87,
       "score": 65.8,
       "reason": "Score 65.8 | P/E 14.5 | RevGrow +48% | RSI 36 oversold",
+      "news_headlines": []
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MKS.L",
+      "name": "Marks and Spencer Group plc",
+      "action": "SELL",
+      "shares": 246,
+      "price": 4.162,
+      "total": 1023.85,
+      "pnl_pct": -8.39,
+      "reason": "Trailing cut -8.4% after 27d"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MKS.L",
+      "name": "Marks and Spencer Group plc",
+      "action": "BUY",
+      "shares": 266,
+      "price": 4.162,
+      "total": 1107.09,
+      "score": 65.9,
+      "reason": "Score 65.9 | P/E 16.6 | RevGrow +15% | RSI 36 oversold",
       "news_headlines": []
     }
   ],
@@ -2049,6 +2072,16 @@
       "return_pct": 21.76,
       "positions": 10,
       "trades_today": 0
+    },
+    {
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17 20:43",
+      "cash": 1498.53,
+      "equity_value": 10836.33,
+      "total_value": 12334.86,
+      "return_pct": 23.35,
+      "positions": 10,
+      "trades_today": 2
     }
   ],
   "created": "2026-03-19",
