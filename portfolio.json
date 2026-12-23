@@ -2112,6 +2112,16 @@
       "return_pct": 25.7,
       "positions": 10,
       "trades_today": 0
+    },
+    {
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23 21:28",
+      "cash": 1498.53,
+      "equity_value": 11147.32,
+      "total_value": 12645.86,
+      "return_pct": 26.46,
+      "positions": 10,
+      "trades_today": 0
     }
   ],
   "created": "2026-03-19",
