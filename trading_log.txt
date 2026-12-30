@@ -4446,3 +4446,24 @@
 [2026-12-29 22:19:59] [INFO] Done | Total: £12,750.30 | Return: +27.50% | Trades: 0
 [2026-12-29 22:19:59] [INFO] Dashboard saved → dashboard.html
 [2026-12-29 22:19:59] [INFO] Complete.
+[2026-12-30 23:37:23] [INFO] Starting FTSE 250 Paper Trading Agent (Cloud)
+[2026-12-30 23:37:23] [INFO] ============================================================
+[2026-12-30 23:37:23] [INFO] FTSE Trading Agent — 2026-12-30 23:37
+[2026-12-30 23:37:23] [INFO] Cash: £1,498.53 | Positions: 10
+[2026-12-30 23:37:26] [INFO] Portfolio total: £12,722.02
+[2026-12-30 23:37:26] [INFO] --- Sell evaluation ---
+[2026-12-30 23:37:27] [INFO]   HOLD LRE.L pnl=+20.0% score=62.5 286d
+[2026-12-30 23:37:28] [INFO]   HOLD INVP.L pnl=+1.2% score=68.3 286d
+[2026-12-30 23:37:28] [INFO]   HOLD UKW.L pnl=+18.9% score=65.1 230d
+[2026-12-30 23:37:28] [INFO]   HOLD IPO.L pnl=+25.3% score=65.0 222d
+[2026-12-30 23:37:29] [INFO]   HOLD NESF.L pnl=+5.7% score=36.8 210d
+[2026-12-30 23:37:30] [INFO]   HOLD TEP.L pnl=-0.9% score=60.2 175d
+[2026-12-30 23:37:30] [INFO]   HOLD TBCG.L pnl=+10.1% score=68.1 50d
+[2026-12-30 23:37:31] [INFO]   HOLD CARD.L pnl=-0.5% score=64.1 40d
+[2026-12-30 23:37:31] [INFO]   HOLD EMG.L pnl=+2.6% score=67.2 28d
+[2026-12-30 23:37:32] [INFO]   HOLD MKS.L pnl=+1.2% score=65.2 13d
+[2026-12-30 23:37:32] [INFO] No buy slots or insufficient cash.
+[2026-12-30 23:37:33] [INFO] ============================================================
+[2026-12-30 23:37:33] [INFO] Done | Total: £12,722.02 | Return: +27.22% | Trades: 0
+[2026-12-30 23:37:33] [INFO] Dashboard saved → dashboard.html
+[2026-12-30 23:37:33] [INFO] Complete.
